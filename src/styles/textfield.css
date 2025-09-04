@@ -1,0 +1,31 @@
+.input-container {
+  position: relative;
+  width: revert;
+  height: 40px;
+  margin: 20px 0;
+}
+
+.input-container input {
+  width: 100%;
+  padding: 12px 14px 10px;
+  font-size: 15px;
+  font-weight: 500;
+  border: 1.5px solid #cbcbcb;
+  border-top-width: 1px;
+  border-radius: 6px 6px 6px 6px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.input-container label {
+  position: absolute;
+  top: 0;
+  left: 10px;
+  transform: translateY(-50%);
+  background: white;
+  padding: 0 4px;
+  color: #6c25ff;
+  font-weight: 600;
+  font-size: 14px;
+  pointer-events: none;
+}

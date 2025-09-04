@@ -1,0 +1,57 @@
+.user-details {
+  display: flex;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  margin: 33px 16px;
+}
+
+.profile-pic-wrapper {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  margin-right: 12px;
+}
+
+.profile-pic {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+.camera-pic {
+  width: 20px;
+  height: 20px;
+}
+.camera-icon {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: #6b24ff;
+  border-radius: 50%;
+  border: 2px solid white;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-name {
+  font-weight: 700;
+  font-size: 16px;
+  color: #000;
+  line-height: 1.2;
+}
+
+.user-email {
+  font-size: 14px;
+  color: #000;
+  opacity: 0.8;
+  line-height: 1.2;
+  margin-top: 2px;
+}
